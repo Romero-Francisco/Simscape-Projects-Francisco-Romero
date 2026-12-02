@@ -1,0 +1,12 @@
+# Simulink / Simscape build artifacts
+slprj/
+*.slxc
+*.slx.original
+*.slx.r20*
+*.autosave
+*.asv
+*.mex*
+*_grt_rtw/
+*_ert_rtw/
+sccprj/
+codegen/
