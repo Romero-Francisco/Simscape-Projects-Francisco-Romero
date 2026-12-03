@@ -1,7 +1,9 @@
 # Simscape Projects
 
 Simscape models developed during the Dynamic Systems course, Electronics and Control Systems Engineering, Universidad Aeronáutica en Querétaro (UNAQ).
+
 Claude was used for organizing and pushing the updates to the repository. No generative AI was used in the development of the models.
+
 Requirements: MATLAB R2025b with Simulink and Simscape (Foundation Library). Open any `.slx` file and run the simulation; results are shown in the model's Scope blocks. Each folder has its own README with screenshots of the model and its results.
 
 ## Featured project
